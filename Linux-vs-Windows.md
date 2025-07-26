@@ -1,5 +1,7 @@
 The differences between Linux and Windows in handling threads stem from their kernel architectures, APIs, and scheduling models. Here’s a breakdown:
 
+https://chatgpt.com/s/t_6884aa6613788191b2063edc4fbbc4e0
+
 🔧 1. Thread Model
 <html>
 <body>
